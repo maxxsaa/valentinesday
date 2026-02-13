@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Italiana&display=swap');
+
+:root {
+  --valentine-pink: #f8b4c4;
+  --valentine-rose: #e11d48;
+  --valentine-deep: #be123c;
+  --valentine-cream: #fff1f2;
+  --valentine-gold: #d4a574;
+  --font-display: 'Italiana', serif;
+  --font-body: 'Cormorant Garamond', serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: var(--font-body);
+  color: #4a0e1a;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Page layout */
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  min-height: 420px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(190, 18, 60, 0.15), 0 0 0 1px rgba(255, 255, 255, 0.8);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.gif-placeholder {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+}
+
+.gif-placeholder.gif-top {
+  margin-bottom: 0.5rem;
+}
+
+.gif-placeholder.gif-success {
+  min-height: 140px;
+  margin-top: 1.5rem;
+}
+
+.gif-placeholder .gif-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.question {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  font-weight: 400;
+  color: var(--valentine-deep);
+  line-height: 1.3;
+  margin: 1.5rem 0 2.5rem;
+  letter-spacing: 0.02em;
+}
+
+.buttons-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-no-teleport {
+  z-index: 10;
+}
+
+.btn {
+  font-family: var(--font-body);
+  font-size: 1.35rem;
+  font-weight: 600;
+  padding: 0.85rem 2.2rem;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  letter-spacing: 0.04em;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-yes {
+  background: linear-gradient(145deg, var(--valentine-rose), var(--valentine-deep));
+  color: white;
+  box-shadow: 0 8px 24px rgba(225, 29, 72, 0.35);
+}
+
+.btn-yes:hover {
+  box-shadow: 0 12px 32px rgba(225, 29, 72, 0.45);
+}
+
+.btn-no {
+  background: linear-gradient(145deg, #fecdd3, var(--valentine-pink));
+  color: var(--valentine-deep);
+  box-shadow: 0 6px 20px rgba(190, 18, 60, 0.2);
+}
+
+.btn-no:hover {
+  box-shadow: 0 8px 24px rgba(190, 18, 60, 0.28);
+}
+
+.success {
+  padding: 1rem 0;
+}
+
+.success-message {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: var(--valentine-deep);
+  animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
